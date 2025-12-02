@@ -7,9 +7,11 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="calculator.css">
-    <link rel="stylesheet" href="government-rates.css">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="about.css">
+<link rel="stylesheet" href="calculator.css">
+ <link rel="stylesheet" href="government-rates.css">
 </head>
 <body>
     <div class="scroll-progress" id="scrollProgress"></div>
@@ -82,11 +84,170 @@
     </div>
 
     <main>
-        <section id="home" class="demo slide-in">
-            <h2 class="section-title">HOME</h2>
-            <p class="muted">Hover over "METER FARE" to see the unified horizontal mega menu. All five items are displayed together in a clean grid layout.</p>
-            <p class="muted">Try the theme toggle button in the top right corner to switch between dark and light modes.</p>
-        </section>
+       <!-- Home Page -->
+<section id="home" class="demo slide-in">
+    <div class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title">Stop Overpaying for Auto/Taxi Rides</h1>
+            <p class="hero-subtitle">True Meter detects tampered meters and calculates accurate fares using GPS distance tracking</p>
+            <div class="hero-buttons">
+                <button class="btn primary-btn pulse">
+                    <i class="fas fa-calculator"></i> Calculate Fare Now
+                </button>
+                <button class="btn secondary-btn">
+                    <i class="fas fa-map-marked-alt"></i> Live Navigation
+                </button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="meter-comparison">
+                <div class="driver-meter">
+                    <h3>Driver's Meter</h3>
+                    <div class="meter-reading fraud">₹120</div>
+                    <div class="meter-status">TAMPERED</div>
+                </div>
+                <div class="vs-circle">VS</div>
+                <div class="true-meter">
+                    <h3>True Meter</h3>
+                    <div class="meter-reading accurate">₹85</div>
+                    <div class="meter-status">ACCURATE</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- How It Works -->
+    <div class="section how-it-works">
+        <h2 class="section-title">How It Works in 3 Simple Steps</h2>
+        <div class="steps-container">
+            <div class="step fade-up">
+                <div class="step-number">1</div>
+                <i class="fas fa-location-crosshairs step-icon"></i>
+                <h3>Enable Location</h3>
+                <p>Allow GPS access to track your ride distance accurately</p>
+            </div>
+            <div class="step fade-up" style="animation-delay: 0.2s;">
+                <div class="step-number">2</div>
+                <i class="fas fa-taxi step-icon"></i>
+                <h3>Select Vehicle</h3>
+                <p>Choose auto-rickshaw or taxi with correct city rates</p>
+            </div>
+            <div class="step fade-up" style="animation-delay: 0.4s;">
+                <div class="step-number">3</div>
+                <i class="fas fa-rupee-sign step-icon"></i>
+                <h3>Get Accurate Fare</h3>
+                <p>Receive real-time fare calculation with breakdown</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Key Features -->
+    <div class="section key-features">
+        <h2 class="section-title">Key Features</h2>
+        <div class="features-grid">
+            <div class="feature-card slide-in-left">
+                <i class="fas fa-satellite-dish"></i>
+                <h3>GPS Tracking</h3>
+                <p>Real-time distance tracking using your phone's GPS</p>
+            </div>
+            <div class="feature-card slide-in-left" style="animation-delay: 0.1s;">
+                <i class="fas fa-calculator"></i>
+                <h3>Real-time Fare</h3>
+                <p>Instant calculation using government-approved rates</p>
+            </div>
+            <div class="feature-card slide-in-left" style="animation-delay: 0.2s;">
+                <i class="fas fa-map"></i>
+                <h3>Route Map</h3>
+                <p>Visual route display with distance markers</p>
+            </div>
+            <div class="feature-card slide-in-left" style="animation-delay: 0.3s;">
+                <i class="fas fa-moon"></i>
+                <h3>Night Fare Detection</h3>
+                <p>Automatic night charge application</p>
+            </div>
+            <div class="feature-card slide-in-left" style="animation-delay: 0.4s;">
+                <i class="fas fa-exclamation-triangle"></i>
+                <h3>Fraud Alerts</h3>
+                <p>Instant notifications for meter tampering</p>
+            </div>
+            <div class="feature-card slide-in-left" style="animation-delay: 0.5s;">
+                <i class="fas fa-city"></i>
+                <h3>Multi-City Support</h3>
+                <p>Works across major Indian cities with local rates</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Problem Awareness -->
+    <div class="section problem-awareness">
+        <h2 class="section-title">The Problem We Solve</h2>
+        <div class="problem-grid">
+            <div class="problem-card scale-in">
+                <div class="problem-icon danger">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <h3>Jumper Method</h3>
+                <p>Hidden switch to increase meter rate rapidly</p>
+            </div>
+            <div class="problem-card scale-in" style="animation-delay: 0.1s;">
+                <div class="problem-icon warning">
+                    <i class="fas fa-magnet"></i>
+                </div>
+                <h3>Magnet Tampering</h3>
+                <p>Magnets placed near meter to speed up reading</p>
+            </div>
+            <div class="problem-card scale-in" style="animation-delay: 0.2s;">
+                <div class="problem-icon danger">
+                    <i class="fas fa-tachometer-alt"></i>
+                </div>
+                <h3>Calibrated Meters</h3>
+                <p>Meters intentionally calibrated to run faster</p>
+            </div>
+            <div class="problem-card scale-in" style="animation-delay: 0.3s;">
+                <div class="problem-icon info">
+                    <i class="fas fa-question-circle"></i>
+                </div>
+                <h3>No Verification</h3>
+                <p>Passengers have no way to verify fare accuracy</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Benefits -->
+    <div class="section benefits">
+        <h2 class="section-title">Benefits for Commuters</h2>
+        <div class="benefits-container">
+            <div class="benefit-item fade-right">
+                <i class="fas fa-shield-alt"></i>
+                <div>
+                    <h3>Protection from Overcharging</h3>
+                    <p>Save up to 40% on your rides by detecting fraud</p>
+                </div>
+            </div>
+            <div class="benefit-item fade-right" style="animation-delay: 0.2s;">
+                <i class="fas fa-eye"></i>
+                <div>
+                    <h3>Complete Transparency</h3>
+                    <p>See exact fare breakdown - distance, time, night charges</p>
+                </div>
+            </div>
+            <div class="benefit-item fade-right" style="animation-delay: 0.4s;">
+                <i class="fas fa-balance-scale"></i>
+                <div>
+                    <h3>Fair Pricing</h3>
+                    <p>Pay exactly what's fair according to government rates</p>
+                </div>
+            </div>
+            <div class="benefit-item fade-right" style="animation-delay: 0.6s;">
+                <i class="fas fa-user-check"></i>
+                <div>
+                    <h3>Confidence in Negotiation</h3>
+                    <p>Show accurate calculation to driver if disputed</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
 <section id="govRates" class="demo slide-in">
     <h2 class="section-title">Government Approved Rates</h2>
     <p class="muted">Official fare tables and regulations based on current government pricing.</p>
@@ -646,30 +807,614 @@
             <!-- END OF FARE CALCULATOR CONTENT -->
         </section>
 
-        <section id="whyChoose" class="demo slide-in">
-            <h2 class="section-title">Why Choose True Meter?</h2>
-            <p class="muted">Learn about our accuracy and transparency benefits.</p>
-        </section>
+       <section id="whyChoose" class="demo slide-in">
+    <h2 class="section-title">Why Choose True Meter?</h2>
+    <p class="muted">Discover the unique advantages that make us the most trusted fare verification platform.</p>
+    
+    <div class="benefits-grid">
+        <!-- Benefit 1 -->
+        <div class="benefit-card fade-up">
+            <div class="benefit-icon">
+                <i class="fas fa-shield-alt"></i>
+            </div>
+            <h3>Anti-Fraud Protection</h3>
+            <p>Real-time detection of tampered meters, jumper methods, and calibration frauds.</p>
+            <div class="benefit-stats">
+                <span class="stat-number">98%</span>
+                <span class="stat-label">Accuracy Rate</span>
+            </div>
+        </div>
+        
+        <!-- Benefit 2 -->
+        <div class="benefit-card fade-up" style="animation-delay: 0.1s;">
+            <div class="benefit-icon">
+                <i class="fas fa-rupee-sign"></i>
+            </div>
+            <h3>Guaranteed Savings</h3>
+            <p>Prevent overcharging with government-approved rates and live fare calculation.</p>
+            <div class="benefit-stats">
+                <span class="stat-number">₹500+</span>
+                <span class="stat-label">Avg Monthly Savings</span>
+            </div>
+        </div>
+        
+        <!-- Benefit 3 -->
+        <div class="benefit-card fade-up" style="animation-delay: 0.2s;">
+            <div class="benefit-icon">
+                <i class="fas fa-bolt"></i>
+            </div>
+            <h3>Instant Verification</h3>
+            <p>Get accurate fare calculation in seconds with GPS-based distance tracking.</p>
+            <div class="benefit-stats">
+                <span class="stat-number">5s</span>
+                <span class="stat-label">Calculation Time</span>
+            </div>
+        </div>
+        
+        <!-- Benefit 4 -->
+        <div class="benefit-card fade-up" style="animation-delay: 0.3s;">
+            <div class="benefit-icon">
+                <i class="fas fa-map-marked-alt"></i>
+            </div>
+            <h3>Live Route Tracking</h3>
+            <p>Real-time GPS tracking with visual route map and distance markers.</p>
+            <div class="benefit-stats">
+                <span class="stat-number">99.5%</span>
+                <span class="stat-label">GPS Accuracy</span>
+            </div>
+        </div>
+        
+        <!-- Benefit 5 -->
+        <div class="benefit-card fade-up" style="animation-delay: 0.4s;">
+            <div class="benefit-icon">
+                <i class="fas fa-calculator"></i>
+            </div>
+            <h3>Complete Fare Breakdown</h3>
+            <p>Detailed breakdown including distance fare, waiting time, and night charges.</p>
+            <div class="benefit-stats">
+                <span class="stat-number">100%</span>
+                <span class="stat-label">Transparency</span>
+            </div>
+        </div>
+        
+        <!-- Benefit 6 -->
+        <div class="benefit-card fade-up" style="animation-delay: 0.5s;">
+            <div class="benefit-icon">
+                <i class="fas fa-city"></i>
+            </div>
+            <h3>Multi-City Support</h3>
+            <p>Works across all major Indian cities with updated government fare charts.</p>
+            <div class="benefit-stats">
+                <span class="stat-number">25+</span>
+                <span class="stat-label">Cities Covered</span>
+            </div>
+        </div>
+    </div>
+    
+    <div class="comparison-section">
+        <h3>🆚 True Meter vs Traditional Methods</h3>
+        <div class="comparison-table">
+            <div class="comparison-header">
+                <div class="comparison-title">Feature</div>
+                <div class="comparison-column">True Meter</div>
+                <div class="comparison-column">Traditional</div>
+            </div>
+            
+            <div class="comparison-row">
+                <div class="comparison-title">Meter Fraud Detection</div>
+                <div class="comparison-value success"><i class="fas fa-check-circle"></i> Real-time</div>
+                <div class="comparison-value error"><i class="fas fa-times-circle"></i> None</div>
+            </div>
+            
+            <div class="comparison-row">
+                <div class="comparison-title">Fare Accuracy</div>
+                <div class="comparison-value success"><i class="fas fa-check-circle"></i> 98%</div>
+                <div class="comparison-value error"><i class="fas fa-times-circle"></i> 60-70%</div>
+            </div>
+            
+            <div class="comparison-row">
+                <div class="comparison-title">GPS Tracking</div>
+                <div class="comparison-value success"><i class="fas fa-check-circle"></i> Live</div>
+                <div class="comparison-value error"><i class="fas fa-times-circle"></i> Manual</div>
+            </div>
+            
+            <div class="comparison-row">
+                <div class="comparison-title">Night Fare Calc</div>
+                <div class="comparison-value success"><i class="fas fa-check-circle"></i> Automatic</div>
+                <div class="comparison-value error"><i class="fas fa-times-circle"></i> Manual</div>
+            </div>
+            
+            <div class="comparison-row">
+                <div class="comparison-title">Cost</div>
+                <div class="comparison-value success"><i class="fas fa-check-circle"></i> Free</div>
+                <div class="comparison-value error"><i class="fas fa-times-circle"></i> Overcharged</div>
+            </div>
+        </div>
+    </div>
+</section>
 
-        <section id="howWorks" class="demo slide-in">
-            <h2 class="section-title">How It Works</h2>
-            <p class="muted">Detailed explanation of our algorithms and technology.</p>
-        </section>
+<section id="howWorks" class="demo slide-in">
+    <h2 class="section-title">How It Works</h2>
+    <p class="muted">Simple, transparent, and effective in just three steps.</p>
+    
+    <div class="steps-timeline">
+        <!-- Step 1 -->
+        <div class="step-container">
+            <div class="step-number pulse-animation">1</div>
+            <div class="step-content slide-in-right">
+                <h3>Start Your Journey</h3>
+                <div class="step-details">
+                    <div class="step-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="step-text">
+                        <p><strong>Enable GPS</strong> on your device and allow location access</p>
+                        <p><strong>Enter destination</strong> or let True Meter detect automatically</p>
+                        <p><strong>Select vehicle type</strong> (Auto, Taxi, App-based)</p>
+                    </div>
+                </div>
+                <div class="step-visual">
+                    <div class="visual-screen">
+                        <div class="screen-header">
+                            <i class="fas fa-location-dot"></i>
+                            <span>Tracking Active</span>
+                        </div>
+                        <div class="screen-content">
+                            <div class="tracking-dot moving"></div>
+                            <div class="route-line"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Step 2 -->
+        <div class="step-container">
+            <div class="step-number pulse-animation" style="animation-delay: 0.5s;">2</div>
+            <div class="step-content slide-in-left">
+                <h3>Track & Calculate</h3>
+                <div class="step-details">
+                    <div class="step-icon">
+                        <i class="fas fa-satellite"></i>
+                    </div>
+                    <div class="step-text">
+                        <p><strong>Real-time tracking</strong> with GPS accuracy</p>
+                        <p><strong>Automatic distance calculation</strong> every 100 meters</p>
+                        <p><strong>Live fare updates</strong> based on government rates</p>
+                    </div>
+                </div>
+                <div class="step-visual">
+                    <div class="visual-screen">
+                        <div class="screen-header">
+                            <i class="fas fa-calculator"></i>
+                            <span>Calculating Fare</span>
+                        </div>
+                        <div class="screen-content">
+                            <div class="fare-display">
+                                <div class="distance">5.2 km</div>
+                                <div class="fare">₹ 85.50</div>
+                                <div class="status">Live</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Step 3 -->
+        <div class="step-container">
+            <div class="step-number pulse-animation" style="animation-delay: 1s;">3</div>
+            <div class="step-content slide-in-right">
+                <h3>Verify & Pay</h3>
+                <div class="step-details">
+                    <div class="step-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <div class="step-text">
+                        <p><strong>Compare driver's meter</strong> with True Meter calculation</p>
+                        <p><strong>Get fraud alert</strong> if discrepancy detected</p>
+                        <p><strong>Pay fair amount</strong> with confidence and transparency</p>
+                    </div>
+                </div>
+                <div class="step-visual">
+                    <div class="comparison-visual">
+                        <div class="meter-comparison">
+                            <div class="meter driver-meter">
+                                <div class="meter-label">Driver</div>
+                                <div class="meter-value">₹ 120</div>
+                                <div class="meter-status error">+₹35</div>
+                            </div>
+                            <div class="vs">VS</div>
+                            <div class="meter true-meter">
+                                <div class="meter-label">True Meter</div>
+                                <div class="meter-value">₹ 85</div>
+                                <div class="meter-status success">Accurate</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="technology-stack">
+        <h3>🔧 Technology Behind True Meter</h3>
+        <div class="tech-grid">
+            <div class="tech-item scale-in">
+                <div class="tech-icon">
+                    <i class="fas fa-satellite"></i>
+                </div>
+                <h4>GPS API</h4>
+                <p>High-precision location tracking</p>
+                <div class="tech-progress">
+                    <div class="progress-bar" style="width: 95%"></div>
+                </div>
+            </div>
+            
+            <div class="tech-item scale-in" style="animation-delay: 0.1s;">
+                <div class="tech-icon">
+                    <i class="fas fa-route"></i>
+                </div>
+                <h4>Routing Algorithms</h4>
+                <p>Optimal path calculation</p>
+                <div class="tech-progress">
+                    <div class="progress-bar" style="width: 92%"></div>
+                </div>
+            </div>
+            
+            <div class="tech-item scale-in" style="animation-delay: 0.2s;">
+                <div class="tech-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h4>Fare Calculator</h4>
+                <p>Real-time price computation</p>
+                <div class="tech-progress">
+                    <div class="progress-bar" style="width: 98%"></div>
+                </div>
+            </div>
+            
+            <div class="tech-item scale-in" style="animation-delay: 0.3s;">
+                <div class="tech-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h4>Fraud Detection</h4>
+                <p>Pattern recognition AI</p>
+                <div class="tech-progress">
+                    <div class="progress-bar" style="width: 88%"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="cta-section">
+        <h3>Ready to Start Your Fair Journey?</h3>
+        <p>Join thousands of smart commuters who trust True Meter for accurate fares.</p>
+        <div class="cta-buttons">
+            <button class="cta-btn primary">
+                <i class="fas fa-download"></i> Get the App
+            </button>
+            <button class="cta-btn secondary">
+                <i class="fas fa-play-circle"></i> Watch Demo
+            </button>
+            <button class="cta-btn outline">
+                <i class="fas fa-book"></i> User Guide
+            </button>
+        </div>
+    </div>
+</section>
 
-        <section id="safetyTips" class="demo slide-in">
-            <h2 class="section-title">Safety Tips</h2>
-            <p class="muted">Important guidelines for safe and fair travel.</p>
-        </section>
+       <section id="safetyTips" class="demo slide-in">
+    <h2 class="section-title">Safety Tips</h2>
+    <p class="muted">Important guidelines for safe and fair travel.</p>
+    
+    <div class="glass-card">
+        <h3>🛡️ Travel Safety & Fair Fare Tips</h3>
+        <ul class="tips-list">
+            <li>
+                <span class="tip-icon">🔄</span>
+                <span>Always verify the meter is reset to the base fare before starting your journey.</span>
+            </li>
+            <li>
+                <span class="tip-icon">📋</span>
+                <span>Request and check the government-approved fare chart card displayed in the vehicle.</span>
+            </li>
+            <li>
+                <span class="tip-icon">📱</span>
+                <span>Compare the meter reading with True Meter calculation throughout your ride.</span>
+            </li>
+            <li>
+                <span class="tip-icon">🚨</span>
+                <span>Report suspicious or tampered meters immediately to local transport authorities.</span>
+            </li>
+            <li>
+                <span class="tip-icon">🧾</span>
+                <span>Always ask for a receipt at the end of your journey for record keeping.</span>
+            </li>
+            <li>
+                <span class="tip-icon">💡</span>
+                <span>Share your ride details with friends or family when traveling alone at night.</span>
+            </li>
+        </ul>
+    </div>
 
-        <section id="about" class="demo slide-in">
-            <h2 class="section-title">ABOUT</h2>
-            <p class="muted">About True Meter and our mission.</p>
-        </section>
+    <div class="safety-grid">
+        <div class="safety-card">
+            <div class="safety-icon emergency">
+                <i class="fas fa-phone-alt"></i>
+            </div>
+            <h4>Emergency Contacts</h4>
+            <p>Save these numbers: Police (100), Ambulance (102), Women's Helpline (1091)</p>
+        </div>
+        
+        <div class="safety-card">
+            <div class="safety-icon verification">
+                <i class="fas fa-shield-alt"></i>
+            </div>
+            <h4>Vehicle Verification</h4>
+            <p>Always note down vehicle number and driver details before your journey</p>
+        </div>
+        
+        <div class="safety-card">
+            <div class="safety-icon payment">
+                <i class="fas fa-rupee-sign"></i>
+            </div>
+            <h4>Payment Safety</h4>
+            <p>Use digital payment methods to avoid cash disputes and maintain records</p>
+        </div>
+        
+        <div class="safety-card">
+            <div class="safety-icon location">
+                <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <h4>Location Sharing</h4>
+            <p>Use True Meter's real-time location sharing feature with trusted contacts</p>
+        </div>
+    </div>
+
+    <div class="meter-tampering-info">
+        <h3>⚠️ How to Identify Tampered Meters</h3>
+        <div class="tampering-grid">
+            <div class="tampering-item">
+                <div class="tampering-sign">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <h5>Fast Running Meter</h5>
+                <p>Fare increases unusually fast compared to distance traveled</p>
+            </div>
+            
+            <div class="tampering-item">
+                <div class="tampering-sign">
+                    <i class="fas fa-tachometer-alt"></i>
+                </div>
+                <h5>Irregular Rate Changes</h5>
+                <p>Fare jumps in large increments instead of gradual increases</p>
+            </div>
+            
+            <div class="tampering-item">
+                <div class="tampering-sign">
+                    <i class="fas fa-times-circle"></i>
+                </div>
+                <h5>Hidden Display</h5>
+                <p>Meter display is covered, poorly lit, or difficult to read</p>
+            </div>
+            
+            <div class="tampering-item">
+                <div class="tampering-sign">
+                    <i class="fas fa-exclamation-triangle"></i>
+                </div>
+                <h5>Unusual Sounds</h5>
+                <p>Clicking or buzzing sounds coming from the meter box</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="action-buttons">
+        <button class="btn emergency-btn">
+            <i class="fas fa-sos"></i> Emergency SOS
+        </button>
+        <button class="btn report-btn">
+            <i class="fas fa-flag"></i> Report Fraud
+        </button>
+        <button class="btn download-btn">
+            <i class="fas fa-download"></i> Download Safety Guide
+        </button>
+    </div>
+</section>
+
+       <!-- About Page -->
+<section id="about" class="about-section">
+    <div class="about-container">
+        <!-- Project Overview -->
+        <div class="about-section-content fade-in">
+            <h2 class="section-title">About True Meter</h2>
+            <p class="lead-text">True Meter is a smart fare verification system designed to combat meter fraud in auto-rickshaws and taxis, ensuring passengers pay only what's fair.</p>
+        </div>
+
+        <!-- The Problem -->
+        <div class="about-card slide-up">
+            <h3><i class="fas fa-exclamation-circle"></i> The Problem</h3>
+            <p>Meter tampering is rampant in public transport. Common techniques include:</p>
+            <ul class="problem-list">
+                <li><strong>Jumper Method:</strong> Hidden switch increases meter rate by 20-40%</li>
+                <li><strong>Magnet Tampering:</strong> Magnets placed near electronic meters to speed them up</li>
+                <li><strong>Calibrated Meters:</strong> Meters intentionally miscalibrated to run faster</li>
+                <li><strong>Software Manipulation:</strong> Digital meters with tampered software</li>
+            </ul>
+            <p>Passengers lack any reliable method to verify if the fare displayed is accurate, leading to systematic overcharging.</p>
+        </div>
+
+        <!-- How We Solve It -->
+        <div class="about-card slide-up" style="animation-delay: 0.2s;">
+            <h3><i class="fas fa-lightbulb"></i> How True Meter Solves It</h3>
+            <div class="solution-grid">
+                <div class="solution-item">
+                    <i class="fas fa-satellite"></i>
+                    <h4>GPS Distance Tracking</h4>
+                    <p>Accurately measures actual distance traveled</p>
+                </div>
+                <div class="solution-item">
+                    <i class="fas fa-file-invoice-dollar"></i>
+                    <h4>Government Rate Charts</h4>
+                    <p>Uses official fare rates for each city</p>
+                </div>
+                <div class="solution-item">
+                    <i class="fas fa-balance-scale-right"></i>
+                    <h4>Real-time Comparison</h4>
+                    <p>Compares driver meter with calculated fare</p>
+                </div>
+                <div class="solution-item">
+                    <i class="fas fa-bell"></i>
+                    <h4>Fraud Detection Alerts</h4>
+                    <p>Instant notification if meter is tampered</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Core Features -->
+        <div class="about-card slide-up" style="animation-delay: 0.4s;">
+            <h3><i class="fas fa-star"></i> Core Features</h3>
+            <div class="features-list">
+                <div class="feature-highlight">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Live Route Tracking</h4>
+                        <p>Real-time map showing your journey with distance markers</p>
+                    </div>
+                </div>
+                <div class="feature-highlight">
+                    <i class="fas fa-receipt"></i>
+                    <div>
+                        <h4>Fare Breakdown</h4>
+                        <p>Detailed breakdown: distance fare, waiting time, night charges</p>
+                    </div>
+                </div>
+                <div class="feature-highlight">
+                    <i class="fas fa-moon"></i>
+                    <div>
+                        <h4>Automatic Night Fare</h4>
+                        <p>Detects night hours and applies correct night charges</p>
+                    </div>
+                </div>
+                <div class="feature-highlight">
+                    <i class="fas fa-database"></i>
+                    <div>
+                        <h4>Multi-City Support</h4>
+                        <p>Pre-loaded fare charts for all major Indian cities</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Technology Stack -->
+        <div class="about-card slide-up" style="animation-delay: 0.6s;">
+            <h3><i class="fas fa-code"></i> Technology Stack</h3>
+            <div class="tech-stack">
+                <div class="tech-item">
+                    <i class="fab fa-html5"></i>
+                    <span>HTML5</span>
+                </div>
+                <div class="tech-item">
+                    <i class="fab fa-css3-alt"></i>
+                    <span>CSS3</span>
+                </div>
+                <div class="tech-item">
+                    <i class="fab fa-js"></i>
+                    <span>JavaScript</span>
+                </div>
+                <div class="tech-item">
+                    <i class="fas fa-map"></i>
+                    <span>Maps API</span>
+                </div>
+                <div class="tech-item">
+                    <i class="fas fa-location-dot"></i>
+                    <span>Geolocation API</span>
+                </div>
+                <div class="tech-item">
+                    <i class="fas fa-server"></i>
+                    <span>Local Storage</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mission Statement -->
+        <div class="mission-card fade-in" style="animation-delay: 0.8s;">
+            <i class="fas fa-bullseye mission-icon"></i>
+            <h3>Our Mission</h3>
+            <p class="mission-text">To create a fair and transparent public transport ecosystem where every passenger can travel with confidence, knowing they're paying exactly what's fair - no more, no less.</p>
+        </div>
+
+        <!-- Future Enhancements -->
+        <div class="about-card slide-up" style="animation-delay: 1s;">
+            <h3><i class="fas fa-rocket"></i> Future Enhancements</h3>
+            <div class="future-grid">
+                <div class="future-item">
+                    <div class="future-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h4>Mobile App</h4>
+                    <p>Dedicated iOS & Android applications</p>
+                </div>
+                <div class="future-item">
+                    <div class="future-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h4>AI Fraud Detection</h4>
+                    <p>Machine learning to detect new tampering patterns</p>
+                </div>
+                <div class="future-item">
+                    <div class="future-icon">
+                        <i class="fas fa-wifi-slash"></i>
+                    </div>
+                    <h4>Offline Mode</h4>
+                    <p>Work without internet connectivity</p>
+                </div>
+                <div class="future-item">
+                    <div class="future-icon">
+                        <i class="fas fa-sos"></i>
+                    </div>
+                    <h4>SOS Button</h4>
+                    <p>Emergency alert with ride details</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Developer Info -->
+        <div class="developer-card fade-in" style="animation-delay: 1.2s;">
+            <div class="developer-header">
+                <div class="developer-avatar">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+                <div>
+                    <h3>Rohit Gupta</h3>
+                    <p class="developer-title">Project Developer</p>
+                </div>
+            </div>
+            <div class="developer-info">
+                <p><i class="fas fa-graduation-cap"></i> TYBSc IT Student</p>
+                <p><i class="fas fa-laptop-code"></i> Web & Software Developer</p>
+                <p><i class="fas fa-university"></i> Academic Project 2024</p>
+            </div>
+            <p class="developer-quote">"Building solutions that make everyday life fairer and more transparent"</p>
+        </div>
+    </div>
+</section>
     </main>
 
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <!-- <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="home.js"></script>
+    <script src="about.js"></script>
     <script src="script.js"></script>
     <script src="calculator.js"></script>
-    <script src="government-rates.js"></script>
+    <script src="government-rates.js"></script> -->
+    <!-- Load Leaflet first -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<!-- Load main navigation script -->
+<script src="script.js"></script>
+<!-- Load other functionality -->
+<script src="calculator.js"></script>
+<script src="government-rates.js"></script>
+<!-- Comment these out temporarily to test -->
+<script src="home.js"></script>
+<!--<script src="about.js"></script> -->
 </body>
 </html>
